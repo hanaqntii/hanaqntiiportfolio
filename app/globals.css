@@ -1,5 +1,12 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+
+@import "tailwindcss";
+
+
+:root{
+  --google-blue:#1a73e8;
+  --google-red:#ea4335;
+  --google-yellow:#fbbc05;
+  --google-green:#34a853;
+}
 
 html,body{height:100%} 
