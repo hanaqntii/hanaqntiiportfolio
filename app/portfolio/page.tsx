@@ -1,7 +1,9 @@
 import { div } from "framer-motion/client";
-
+import Nav from "@/components/Nav";
 export default function PotrfolioPage() {
     return (
-        <div> portfolio</div>
+        <div>
+            <Nav /> 
+            portfolio</div>
     )
 }

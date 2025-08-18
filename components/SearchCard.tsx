@@ -4,47 +4,57 @@ import Link from "next/link";
 
 const script = "what we should know about hana?";
 
+// 🔴 فلگ ماژول‌-اسکوپ (خارج از کامپوننت)
+let hasTypedOnce = false;
+
 export default function SearchCard() {
   const [text, setText] = useState("");
   const [showSuggestions, setShowSuggestions] = useState(false);
 
   useEffect(() => {
+    // اگر قبلاً در همین سشن (بدون رفرش) اجرا شده:
+    if (hasTypedOnce) {
+      setText(script);
+      setShowSuggestions(true);
+      return; // دیگر انیمیشن اجرا نکن
+    }
+
+    // بار اول در این سشن → انیمیشن تایپ
     let i = 0;
-    const id = setInterval(() => {
+    function typeChar() {
       if (i <= script.length) {
         setText(script.slice(0, i++));
-        const delay= 60+ Math.random() * 60; // Random delay between 40ms and 100ms
-        setTimeout(() => {}, delay); // Simulate typing delay
+        const delay = 60 + Math.random() * 60; // تاخیر رندوم طبیعی
+        setTimeout(typeChar, delay);
       } else {
-        clearInterval(id);
-        setShowSuggestions(true); // بعد از اتمام تایپ، ساجسشن‌ها باز بشن
+        setShowSuggestions(true);
+        hasTypedOnce = true; // علامت‌گذاری برای این سشن
       }
-    }, [60, 60][Math.floor(Math.random() * 2)]); // Randomly choose between 40ms and 60ms
-    return () => clearInterval(id);
+    }
+
+    typeChar();
   }, []);
 
   return (
     <div className="mx-auto max-w-2xl rounded-2xl border shadow-sm p-4 md:p-6 md:pt-3 md:pb-0 bg-white border-neutral-200 shadow-card">
-      {/* سرچ‌بار */}
-      <div className="flex items-center  gap-3 ">
+      <div className="flex items-center gap-3">
         <span className="text-neutral-400">🔎</span>
         <input
           value={text}
           readOnly
           aria-label="search"
-          className="w-full  outline-none bg-transparent placeholder-neutral-700 text-sm"
+          className="w-full outline-none bg-transparent placeholder-neutral-700 text-sm"
           placeholder="search…"
         />
         <button
-          className="text-neutral-700 "
-          onClick={() => { setText(""); setShowSuggestions(false); }}
+          className="text-neutral-700"
+          onClick={() => { setText(""); setShowSuggestions(false); /* عمداً فلگ رو دست نمی‌زنیم */ }}
           aria-label="clear"
         >
           ✖️
         </button>
       </div>
 
-      {/* ساجسشن‌ها: اول مخفی، بعد پایان تایپ با ترنزیشن باز میشه */}
       <div
         className={`overflow-hidden transition-all duration-1000 border-t pt-2 border-neutral-200 ${
           showSuggestions ? "max-h-[500px] opacity-100 mt-4" : "max-h-0 opacity-0 mt-0"
