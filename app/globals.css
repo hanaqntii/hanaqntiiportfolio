@@ -18,3 +18,6 @@ html,body{height:100%}
   vertical-align: middle;
   display: inline-block;
 }
+
+summary::-webkit-details-marker { display: none; }
+summary::marker { display: none; }

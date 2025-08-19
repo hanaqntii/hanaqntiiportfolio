@@ -1,24 +1,38 @@
-import { div } from "framer-motion/client";
-import Link from "next/link";
-import Image from "next/image";
-import Icon from "@/components/Icon";
+"use client";
+import { useState } from "react";
 
-// app/about/page.tsx
+const tabs = [
+  { key: "about", label: "About", },
+  { key: "portfolio", label: "Portfolio", content: <p>Portfolio content...</p> },
+  { key: "contact", label: "Contact", content: <p>Contact Hana content...</p> },
+];
 
-export default function AboutPage() {
+export default function AboutNav() {
+  const [activeTab, setActiveTab] = useState("about");
+
   return (
-    <div>
-    <header className="border-b-1 mt-3 border-neutral-200  ">
-      <div className="container h-10 flex items-center px-6  justify-between">
-        <nav className="flex items-center gap-6 text-xs text-neutral-700">
-          <Link href="/" className="hover:opacity-80">Home</Link>
-          <Link href="/about" className="hover:opacity-80 border-b-4 py-3 border-neutral-800">About</Link>
-          <Link href="/portfolio" className="hover:opacity-80">Portfolio</Link>
-          <Link href="/contact" className="hover:opacity-80">Contact</Link>
-        </nav>
+    <div className="mt-3 ml-6">
+      {/* نوار تب‌ها */}
+      <nav className="flex gap-6 border-b border-neutral-200 text-sm">
+        {tabs.map((tab) => (
+          <button
+            key={tab.key}
+            onClick={() => setActiveTab(tab.key)}
+            className={`py-2 ${
+              activeTab === tab.key
+                ? "border-b-2 border-blue-600 text-blue-600 font-medium"
+                : "text-neutral-600 hover:text-neutral-800"
+            }`}
+          >
+            {tab.label}
+          </button>
+        ))}
+      </nav>
+
+      {/* محتوای تب فعال */}
+      <div className="mt-4">
+        {tabs.find((t) => t.key === activeTab)?.content}
       </div>
-    </header>
     </div>
-  )
+  );
 }
-   
