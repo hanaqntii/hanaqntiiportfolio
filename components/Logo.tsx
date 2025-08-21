@@ -5,12 +5,13 @@ export default function Logo() {
       <span style={{color:'var(--google-red)'}}>a</span>
       <span style={{color:'var(--google-yellow)'}}>n</span>
       <span style={{color:'var(--google-blue)'}}>a</span>{' '}
-      <span style={{color:'var(--google-green)'}}>Q</span>
-      <span style={{color:'var(--google-red)'}}>a</span>
-      <span style={{color:'var(--google-yellow)'}}>n</span>
-      <span style={{color:'var(--google-blue)'}}>a</span>
-      <span style={{color:'var(--google-green)'}}>t</span>
-      <span style={{color:'var(--google-red)'}}>i</span>
+      <span style={{color:'var(--google-green)'}}>G</span>
+      <span style={{color:'var(--google-red)'}}>h</span>
+      <span style={{color:'var(--google-yellow)'}}>a</span>
+      <span style={{color:'var(--google-blue)'}}>n</span>
+      <span style={{color:'var(--google-green)'}}>a</span>
+      <span style={{color:'var(--google-red)'}}>t</span>
+      <span style={{color:'var(--google-yellow)'}}>i</span>
     </h1>
   );
 }
