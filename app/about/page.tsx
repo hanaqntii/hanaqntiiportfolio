@@ -4,13 +4,18 @@ import Image from "next/image";
 import Icon from "@/components/Icon";
 import AboutNav from "@/components/AboutNav";
 import AskItem from "@/components/AskItem";
-import { header } from "framer-motion/client";
+import SkillSlider from "@/components/SkillsSlider";
+import ProjectCard from "@/components/ProjectCard";
 
 export default function AboutPage() {
+    const projects = [
+    { title:"Weather App", desc:"Clean UI, context, forecast, responsive", href:"#", tags:["React","API","Context"]},
+    { title:"Portfolio Site", desc:"This site — playful Google‑style concept", href:"#", tags:["Next.js","Tailwind"]},
+  ]
   return (
     
     <>
-    <header className="bg-white mt-10">
+    <header className="bg-white mt-10 ml-16 mr-16">
       <div className="mx-auto  px-4 py-4 flex items-center justify-between gap-4 ">
         <div className="flex items-center gap-4 w-3/4 }">
           <Image src="/logo.png" alt="Logo" width={110} height={50} className="h-10" />
@@ -39,7 +44,7 @@ export default function AboutPage() {
                 
       </div>
     </header>
-    <main className="mx-auto max-w-6xl px-4  md:px-8">
+    <main className="mx-auto max-w-6xl px-4  md:px-8 pb-16">
       {/* Header: Search + Tabs (full-width section) */}
       
       <section className="mb-8">
@@ -68,7 +73,9 @@ export default function AboutPage() {
               TypeScript…
             </p>
           </article>
-
+            <section className="space-y-2 ml-6" >
+          <SkillSlider/>
+            </section> 
           {/* People also ask */}
           <div className="overflow-hidden pl-2 ">
             <div className="px-4 py-3 font-medium">People also ask</div>
@@ -82,15 +89,13 @@ export default function AboutPage() {
               More case studies and open-source.
             </AskItem>
           </div>
-
+        
           {/* Showcase sections */}
           <section className="space-y-2 ml-6">
             <h3 className="font-semibold">Top Work</h3>
-            <div className="grid grid-cols-3 gap-3">
-              <div className="h-20 rounded-lg bg-neutral-200" />
-              <div className="h-20 rounded-lg bg-neutral-200" />
-              <div className="h-20 rounded-lg bg-neutral-200" />
-            </div>
+            <div className="grid md:grid-cols-2 gap-6">
+             {projects.map(p => <ProjectCard key={p.title} {...p}/>)}
+      </div>
           </section>
 
           <section className="space-y-2 ml-6">
@@ -101,10 +106,12 @@ export default function AboutPage() {
               <div className="h-10 w-16 rounded-lg bg-neutral-200" />
             </div>
           </section>
+       
+       
         </section>
 
         {/* Aside column */}
-        <aside className="h-fit rounded-2xl p-1 sticky top-32">
+        <aside className="h-fit rounded-2xl p-1 ">
           {/* Small gallery */}
           <div className="grid grid-cols-9 gap-1 grid-rows-2">
             <div className="col-span-3 row-span-2 rounded-tl-xl bg-neutral-200" />
