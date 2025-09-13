@@ -1,5 +1,5 @@
-
 "use client";
+
 import { useRouter, useSearchParams } from "next/navigation";
 import AboutDeatails from "@/components/about/AboutDeatails";
 import PortfolioDetails from "@/components/Skills";        

@@ -1,22 +1,21 @@
 
-
-import AboutTabs from "@/components/about/AboutTabs";
+import { Suspense } from "react";
 import HeadComponent from "@/components/HeadComponent";
-import type { Metadata } from "next";
+import AboutTabs from "@/components/about/AboutTabs";
+import AboutSkills from "@/components/Skills";
 
-export const metadata: Metadata = {
-  title: "Hana Ghanati — Unofficial Wiki",
-  description: "Front-end developer & UI/UX designer. Skills, projects, and biography."
-};
 export default function AboutPage() {
-    
   return (
-    
-    <>
-    <HeadComponent search="about hana"/>
-    <main className="md:mx-5  max-w-full mt-16 md:px-8">      
-        <AboutTabs/>
+    <main className="max-w-6xl px-4 py-8">
+      <Suspense fallback={null}>
+        <HeadComponent search="hana portfolio" />
+      </Suspense>
+      <Suspense fallback={<p className="text-neutral-500">Loading tabs…</p>}>
+        <AboutTabs />
+      </Suspense>
+      <Suspense fallback={<p className="text-neutral-500 mt-4">Loading skills…</p>}>
+        <AboutSkills />
+      </Suspense>
     </main>
-    </>
   );
 }

@@ -19,12 +19,12 @@ export default function ProjectCard(p: Project) {
       )}
       <div className="p-4">
         <h3 className="font-medium">{p.title}</h3>
-        <p className="mt-1 text-sm text-neutral-600">{p.desc}</p>
-        <ul className="mt-2 flex flex-wrap gap-2 text-xs text-blue-600">
-          {p.tags.map((t) => (
-            <li key={t}>#{t}</li>
-          ))}
-        </ul>
+       <p className="mt-1 text-sm text-neutral-600">{p.desc}</p>
+<ul className="mt-2 flex flex-wrap gap-2 text-xs text-blue-600">
+  {p.tags?.map((t) => (
+    <li key={t}>#{t}</li>
+  ))}
+</ul>
       </div>
     </Link>
   );

@@ -30,8 +30,8 @@ export default function ContactDetails() {
         </div>
 
         <div className="flex flex-col gap-5">
-          <h1 className="text-3xl font-semibold text-neutral-800">Let’s talk</h1>
-          <p className="text-neutral-800">Fill the form—I'll reply soon.</p>
+          <h1 className="text-3xl font-semibold text-neutral-800">Let&apos;s talk</h1>
+          <p className="text-neutral-800">Fill the form—I&apos;ll reply soon.</p>
 
           <form onSubmit={onSubmit} className="grid gap-4">
             <input name="name" placeholder="Your name" autoComplete="name" required

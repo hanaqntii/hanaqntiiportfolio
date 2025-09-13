@@ -1,5 +1,4 @@
 
-import Link from "next/link"
 import SignIn from "./SIgnIn"
 
 export default function Navbar(){

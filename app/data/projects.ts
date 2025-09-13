@@ -1,11 +1,13 @@
 
 export type Project = {
-  slug: string;     
+  slug: string;
   title: string;
   desc: string;
-  tags: string[];
-  image?: string;     
-  href?: string;    
+  image?: string;
+  tags?: string[];
+  demo?: string;
+  github?: string; 
+   href?: string;
 };
 
 
@@ -98,4 +100,4 @@ export const Topwork:Project[]=[
   },
 
 ]
-export const projects: Project[] = [...graphicProjects, ...frontendProjects];
+export const projects: Project[] = [...graphicProjects, ...frontendProjects,...Topwork];
