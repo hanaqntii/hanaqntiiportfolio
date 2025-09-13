@@ -1,22 +1,19 @@
 
 import Link from "next/link"
-import Image from "next/image"
+import SignIn from "./SIgnIn"
 
 export default function Navbar(){
   return (
-    <header className="border-b border-neutral-200  ">
-      <div className="container h-10 flex items-center px-24  justify-between">
+    <header className="  w-full flex align-middle mx-24 mt-5 ">
+      <div className="container h-10 flex align-middle  justify-between">
         <nav className="flex items-center gap-6 text-sm">
-          <Link href="/" className="hover:opacity-80">Home</Link>
+         {/*   <Link href="/" className="hover:opacity-80">Home</Link>
           <Link href="/about" className="hover:opacity-80">About</Link>
           <Link href="/portfolio" className="hover:opacity-80">Portfolio</Link>
-          <Link href="/contact" className="hover:opacity-80">Contact</Link>
+          <Link href="/contact" className="hover:opacity-80">Contact</Link>*/}
         </nav>
-        <div className="flex items-center gap-3">
-          <span className="text-sm text-neutral-500">Gmail</span>
-          <div className="w-8 h-8 rounded-full overflow-hidden border border-neutral-200">
-            <Image src="/images/hana.jpg" alt="Hana" width={32} height={32}/>
-          </div>
+        <div className="flex items-center gap-3 mb-1 ">
+         <SignIn/>
         </div>
       </div>
     </header>

@@ -1,38 +1,31 @@
+import Link from "next/link";
+import Image from "next/image";
+import type { Project } from "@/app/data/projects"; 
 
-import Image from "next/image"
-
-type ProjectCardProps = {
-  title: string;
-  desc: string;
-  href: string;
-  tags?: string[];
-};
-
-export default function ProjectCard({
-  title,
-  desc,
-  href,
-  tags = [],
-}: ProjectCardProps) {
+export default function ProjectCard(p: Project) {
   return (
-    <a
-      href={href}
-      target="_blank"
-      rel="noreferrer"
-      className="block border border-neutral-200 rounded-xl p-4 shadow-card"
-    >
-      <div className="aspect-video w-full bg-neutral-100 rounded-lg mb-3 overflow-hidden grid place-items-center">
-        <span className="text-xs text-neutral-400">project preview</span>
+    <Link href={`/projects/${p.slug}`} className="group block rounded-xl border hover:shadow-md">
+      {p.image && (
+        <div className="relative h-40 overflow-hidden rounded-t-xl">
+          <Image
+            src={p.image}
+            alt={p.title}
+            fill
+            className="object-cover transition group-hover:scale-105"
+            sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw"
+            priority={false}
+          />
+        </div>
+      )}
+      <div className="p-4">
+        <h3 className="font-medium">{p.title}</h3>
+        <p className="mt-1 text-sm text-neutral-600">{p.desc}</p>
+        <ul className="mt-2 flex flex-wrap gap-2 text-xs text-blue-600">
+          {p.tags.map((t) => (
+            <li key={t}>#{t}</li>
+          ))}
+        </ul>
       </div>
-      <h3 className="font-medium">{title}</h3>
-      <p className="text-sm text-neutral-600 mt-1">{desc}</p>
-      <div className="mt-3 flex flex-wrap gap-2">
-        {tags.map((t) => (
-          <span key={t} className="badge">
-            {t}
-          </span>
-        ))}
-      </div>
-    </a>
+    </Link>
   );
 }

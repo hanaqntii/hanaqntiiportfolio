@@ -1,26 +1,13 @@
+// SkillsCarousel.tsx
 "use client";
-import React from "react";
-
-type Skill = { name: string; level: number; icon?: React.ReactNode };
-
-const skills: Skill[] = [
-  { name: "React", level: 5 },
-  { name: "Next.js", level: 4 },
-  { name: "TypeScript", level: 4 },
-  { name: "Tailwind", level: 5 },
-  { name: "Node.js", level: 3 },
-];
-
+import Image from "next/image";
+import Icon from "@/components/Icon";
+import { skills } from "@/app/about/about.data";
 function LevelDots({ n }: { n: number }) {
   return (
     <div className="flex gap-1 mt-2">
       {Array.from({ length: 5 }).map((_, i) => (
-        <span
-          key={i}
-          className={`h-1.5  rounded-full ${
-            i < n ? "bg-neutral-800" : "bg-neutral-300"
-          }`}
-        />
+        <span key={i} className={`h-1.5 w-6 rounded-full ${i < n ? "bg-neutral-800" : "bg-neutral-300"}`} />
       ))}
     </div>
   );
@@ -28,28 +15,33 @@ function LevelDots({ n }: { n: number }) {
 
 export default function SkillsCarousel() {
   return (
-    <section className="max-w-full">
+    <section className="w-full max-w-xl min-w-0"> {/* عرض صفحه ثابت */}
       <div className="mb-3 flex items-center justify-between">
-        <h3 className="font-bold ">Skills</h3>
+        <h3 className="font-semibold text-xl">
+          Skills <Icon name="more_vert" className="text-neutral-900" />
+        </h3>
       </div>
 
-      {/* ظرف محدود به ستون */}
-      <div className="flex gap-4  overflow-x-auto scroll-smooth snap-x snap-mandatory pb-2 
-                      [-ms-overflow-style:none] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden
-                      max-w-full">
-        {skills.map((s) => (
-          <div
-            key={s.name}
-            className="snap-start shrink-0   w-3/12
-                       rounded-xl border border-neutral-200 bg-white p-4"
-          >
-            <div className="h-28 rounded-lg bg-neutral-100 mb-3 grid place-items-center w-full">
-              <span className="text-xs text-neutral-400 ">{s.name}</span>
+      {/* ظرف جلوگیری از اورفلو سراسری */}
+      <div className=" overflow-x-hidden w-full max-w-full min-w-0">
+        {/* اسکرولر افقی داخل همین ظرف */}
+        <div className="flex flex-nowrap gap-4 w-full min-w-0
+                        overflow-x-auto scroll-smooth snap-x snap-mandatory no-scrollbar pb-2">
+          {skills.map((s) => (
+            <div
+              key={s.name}
+              className="snap-start 
+                         min-w-[10rem] sm:min-w-[10rem] md:min-w-[10rem] lg:min-w-[9rem]
+                         rounded-xl border border-neutral-200 bg-white p-4"
+            >
+              <div className=" relative w-20 h-20 rounded-lg  mb-3 grid place-items-center">
+                <Image src={`/skillicon/${s.name}.svg`} alt={`${s.name} logo`} fill className="mb-6 object-contain" />
+              </div>
+              <h4 className="font-medium capitalize">{s.name}</h4>
+              <LevelDots n={s.level} />
             </div>
-            <h4 className="font-medium">{s.name}</h4>
-            <LevelDots n={s.level} />
-          </div>
-        ))}
+          ))}
+        </div>
       </div>
     </section>
   );
