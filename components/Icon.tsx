@@ -8,20 +8,11 @@ type Props = {
   className?: string;
 };
 
-export default function Icon({
-  name,
-  size = 24,
-  weight = 400,
-  fill = 0,
-  className = "",
-}: Props) {
+export default function Icon({ name, size=24, weight=400, fill=0, className="" }: Props) {
   return (
     <span
       className={`material-symbols-outlined ${className}`}
-      style={{
-        fontVariationSettings: `'FILL' ${fill}, 'wght' ${weight}, 'GRAD' 0, 'opsz' ${size}`,
-        fontSize: size,
-      }}
+      style={{ fontVariationSettings: `'FILL' ${fill}, 'wght' ${weight}, 'GRAD' 0, 'opsz' ${size}`, fontSize: size }}
       aria-hidden="true"
     >
       {name}
