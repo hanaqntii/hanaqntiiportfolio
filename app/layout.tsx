@@ -28,6 +28,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <meta name="viewport" content="width=device-width, initial-scale=1 antialiased" />
       </head>
     <body className={`${inter.className} min-h-screen bg-white text-neutral-900`}>
+      <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@
+      20..48,100..700,0..1,-50..200&display=swap"
+    rel="stylesheet"
+  />
         <a href="#content" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 bg-black text-white px-3 py-1 rounded">
           Skip to content
         </a>
