@@ -43,7 +43,7 @@ useEffect(() => {
 }, []);
 
   return (
-    <div className={`mx-auto w-1/2  max-w-6xl p-6 md:pt-3  border shadow-sm   md:pb-0 bg-white border-neutral-200 shadow-card ${
+    <div className={`mx-auto  w-auto md:w-1/2  max-w-6xl p-6 md:pt-3  border shadow-sm   md:pb-0 bg-white border-neutral-200 shadow-card ${
           showSuggestions ? " rounded-2xl " : " rounded-full "
         }`} >
       <div className="flex items-center gap-3">

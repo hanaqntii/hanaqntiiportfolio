@@ -28,7 +28,7 @@ export default function HeadComponent({search}:HeadProps) {
           aria-label="site search"
         >
           <input
-            className=" w-[80%] bg-transparent outline-none text-sm ml-3"
+            className=" w-auto bg-transparent outline-none text-sm ml-3"
             defaultValue={search}
             aria-label="search"
           />
