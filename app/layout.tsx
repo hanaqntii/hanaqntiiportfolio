@@ -22,6 +22,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <head>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link
+  rel="preload"
+  as="font"
+  href="/fonts/MaterialSymbolsOutlined.ttf"
+  type="font/ttf"
+  crossOrigin=""
+/>
       </head>
       <body className={`${inter.className} min-h-screen bg-white text-neutral-900 antialiased`}>
         <a
