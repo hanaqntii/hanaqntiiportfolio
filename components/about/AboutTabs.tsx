@@ -2,25 +2,19 @@
 
 import { useRouter, useSearchParams } from "next/navigation";
 import AboutDeatails from "@/components/about/AboutDeatails";
-import PortfolioDetails from "@/components/Skills";        
+import PortfolioDetails from "@/components/Skills";
 import ContactDetails from "@/components/ContactDetails";
 
 const TABS = ["about", "portfolio", "contact"] as const;
 type Tab = typeof TABS[number];
-
-function isTab(v: string | null): v is Tab {
-  return !!v && (TABS as readonly string[]).includes(v);
-}
+const isTab = (v: string | null): v is Tab => !!v && (TABS as readonly string[]).includes(v!);
 
 export default function AboutTabs() {
   const router = useRouter();
   const params = useSearchParams();
 
   const active: Tab = isTab(params.get("tab")) ? (params.get("tab") as Tab) : "about";
-
-  const setTab = (t: Tab) => {
-    router.replace(`/about?tab=${t}`, { scroll: false });
-  };
+  const setTab = (t: Tab) => router.replace(`/about?tab=${t}`, { scroll: false });
 
   return (
     <div className="mt-3 lg:mx-16 mx-1">
@@ -32,13 +26,8 @@ export default function AboutTabs() {
               key={t}
               role="tab"
               aria-selected={selected}
-              aria-controls={`panel-${t}`}
               onClick={() => setTab(t)}
-              className={`py-2 -mb-px transition ${
-                selected
-                  ? "border-b-2 border-blue-600 text-blue-600 font-medium"
-                  : "text-neutral-600 hover:text-neutral-800"
-              }`}
+              className={`py-2 -mb-px transition ${selected ? "border-b-2 border-blue-600 text-blue-600 font-medium" : "text-neutral-600 hover:text-neutral-800"}`}
             >
               {t[0].toUpperCase() + t.slice(1)}
             </button>
@@ -46,17 +35,10 @@ export default function AboutTabs() {
         })}
       </nav>
 
-      
       <section className="py-6">
-        <div id="panel-about" role="tabpanel" hidden={active !== "about"}>
-          <AboutDeatails />
-        </div>
-        <div id="panel-portfolio" role="tabpanel" hidden={active !== "portfolio"}>
-          <PortfolioDetails />
-        </div>
-        <div id="panel-contact" role="tabpanel" hidden={active !== "contact"}>
-          <ContactDetails />
-        </div>
+        {active === "about" && <AboutDeatails />}
+        {active === "portfolio" && <PortfolioDetails />}
+        {active === "contact" && <ContactDetails />}
       </section>
     </div>
   );

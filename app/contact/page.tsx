@@ -1,23 +1,22 @@
-// app/contact/page.tsx
+"use client";
+
 import { Suspense } from "react";
+import AboutSkills from "@/components/Skills";
 import HeadComponent from "@/components/HeadComponent";
 import AboutTabs from "@/components/about/AboutTabs";
-import ContactClient from "./ContactClient";
 
-export default function ContactPage() {
+export default function AboutPage() {
   return (
     <>
-      <Suspense fallback={null}>
-        <HeadComponent search="contact with me" />
-      </Suspense>
-
-      <Suspense fallback={<p className="p-4 text-neutral-500">Loading…</p>}>
-        <ContactClient />
-      </Suspense>
-
-      <Suspense fallback={null}>
-        <AboutTabs />
-      </Suspense>
+      <HeadComponent search="hana portfolio" />
+      <main className="max-w-6xl px-4 py-8">
+        <Suspense fallback={<p className="text-neutral-500">Loading tabs…</p>}>
+          <AboutTabs />
+        </Suspense>
+        <Suspense fallback={<p className="text-neutral-500 mt-4">Loading skills…</p>}>
+          <AboutSkills />
+        </Suspense>
+      </main>
     </>
   );
 }
