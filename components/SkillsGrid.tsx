@@ -24,7 +24,7 @@ export default function SkillsGrid() {
     <section className="w-full">
       <div className="mb-6 flex items-center justify-between border-b-1 border-neutral-200">
         <h3 className="font-semibold text-xl mb-5 pt-5  text-neutral-800 ">
-          Skills she have<Icon name="more_vert" className="text-neutral-900" />
+           hana s Skills<Icon name="more_vert" className="text-neutral-900" />
         </h3>
       </div>
 
