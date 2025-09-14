@@ -36,9 +36,9 @@ export default function SkillsGrid() {
           >
             <div className="relative w-20 h-20 mb-3">
               <img
-                src={`/skillicon/${s.name}.svg`}
+                src={`/skillicon/${s.name}.svg?v=2`}
                 alt={`${s.name} logo`}
-                className="object-contain"
+                className="object-contain size-12"
               />
             </div>
             <h4 className="font-medium capitalize">{s.name}</h4>

@@ -41,7 +41,6 @@ export const skills: Skill[] = [
   { name: "javascript", level: 3 },
   { name: "bootstrap", level: 5 },
   { name: "less", level: 4 },
-  { name: "netlify", level: 5 },
   { name: "npm", level: 3 },
   { name: "illustrator", level: 5 },
   { name: "vercel", level: 4 },

@@ -34,7 +34,7 @@ export default function SkillsCarousel() {
                          rounded-xl border border-neutral-200 bg-white p-4"
             >
               <div className=" relative w-20 h-20 rounded-lg  mb-3 grid place-items-center">
-                <img src={`/skillicon/${s.name}.svg`} alt={`${s.name} logo`}  className="mb-6  object-contain" />
+                <img src={`/skillicon/${s.name}.svg?v=2`} alt={`${s.name} logo`}  className="mb-6  object-contain" />
               </div>
               <h4 className="font-medium capitalize">{s.name}</h4>
               <LevelDots n={s.level} />
