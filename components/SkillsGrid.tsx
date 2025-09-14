@@ -1,6 +1,6 @@
 // components/SkillsGrid.tsx
 "use client";
-import Image from "next/image";
+
 import Icon from "@/components/Icon";
 import { skills } from "@/app/about/about.data";
 
@@ -35,10 +35,9 @@ export default function SkillsGrid() {
             className=" bg-white p-4 flex flex-col items-center"
           >
             <div className="relative w-20 h-20 mb-3">
-              <Image
+              <img
                 src={`/skillicon/${s.name}.svg`}
                 alt={`${s.name} logo`}
-                fill
                 className="object-contain"
               />
             </div>
