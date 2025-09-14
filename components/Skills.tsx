@@ -22,7 +22,6 @@ export default function AboutSkills() {
       <div className="mt-10">
         <div className="mb-3 flex items-center justify-between">
           <h3 className="text-xl text-neutral-800">My Work</h3>
-          <a href="/portfolio" className="text-sm text-blue-700 hover:underline">See all</a>
         </div>
 
        
