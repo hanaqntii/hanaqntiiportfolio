@@ -2,13 +2,13 @@
 "use client";
 import { useState, useMemo } from "react";
 import ProjectCard from "@/components/ProjectCard";
-import { graphicProjects, frontendProjects } from "@/app/data/projects"; // هر دو آرایه اینجاست
+import { graphicProjects, frontendProjects } from "@/app/data/projects"; 
 import SkillsGrid from "./SkillsGrid";
 
 type Tab = "graphic" | "frontend";
 
 export default function AboutSkills() {
-  const [tab, setTab] = useState<Tab>("graphic");
+  const [tab, setTab] = useState<Tab>("frontend");
 
   const data = useMemo(
     () => (tab === "graphic" ? graphicProjects : frontendProjects),
@@ -27,8 +27,9 @@ export default function AboutSkills() {
        
         <div className="mb-4 flex items-center gap-8 border-b border-neutral-200">
           {[
-            { k: "graphic", label: "Graphic Design" },
+           
             { k: "frontend", label: "Front-End Development" },
+            { k: "graphic", label: "Graphic Design" },
           ].map((t) => {
             const active = tab === (t.k as Tab);
             return (
