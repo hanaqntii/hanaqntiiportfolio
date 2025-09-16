@@ -1,4 +1,3 @@
-
 export type Project = {
   slug: string;
   title: string;
@@ -6,10 +5,9 @@ export type Project = {
   image?: string;
   tags?: string[];
   demo?: string;
-  github?: string; 
-   href?: string;
+  github?: string;
+  href?: string;
 };
-
 
 export const graphicProjects: Project[] = [
   {
@@ -29,7 +27,6 @@ export const graphicProjects: Project[] = [
     image: "/projects/landinghero.png",
   },
 ];
-
 
 export const frontendProjects: Project[] = [
   {
@@ -69,8 +66,8 @@ export const frontendProjects: Project[] = [
   },
 ];
 
-export const Topwork:Project[]=[
-      {
+export const Topwork: Project[] = [
+  {
     slug: "weather-app",
     title: "Weather App",
     desc: "Clean UI, forecast with Context API, responsive design",
@@ -96,8 +93,11 @@ export const Topwork:Project[]=[
     title: "Shoe Shop",
     desc: "E-commerce demo with Next.js + TypeScript",
     tags: ["Next.js", "TypeScript", "Tailwind"],
-    image: "/projects/shoeshop.png",
+    image: "/projects/jobhunter.png",
   },
-
-]
-export const projects: Project[] = [...graphicProjects, ...frontendProjects,...Topwork];
+];
+export const projects: Project[] = [
+  ...graphicProjects,
+  ...frontendProjects,
+  ...Topwork,
+];

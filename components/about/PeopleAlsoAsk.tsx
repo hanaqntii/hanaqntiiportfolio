@@ -6,14 +6,14 @@ type QA = { q: string; a: string };
 export default function PeopleAlsoAsk({ items }: { items: QA[] }) {
   return (
     <div className="overflow-hidden">
-      <h3 className="px-4 py-3 text-xl font-medium flex items-center gap-4 text-neutral-900">
+      <h3 className=" py-3 text-xl font-medium flex items-center gap-4 text-neutral-900">
         People also ask
       </h3>
 
       {items.map(({ q, a }) => (
         <details
           key={q}
-          className="group border-b border-neutral-200 last:border-b-0 px-4 py-3"
+          className="group border-b border-neutral-200 last:border-b-0  py-3"
         >
           <summary className="flex items-center justify-between gap-3 cursor-pointer px-4">
             <span className="text-sm text-neutral-800">{q}</span>

@@ -4,6 +4,8 @@ import { useState, useMemo } from "react";
 import ProjectCard from "@/components/ProjectCard";
 import { graphicProjects, frontendProjects } from "@/app/data/projects"; 
 import SkillsGrid from "./SkillsGrid";
+import SkillsCircles from "@/components/portfolio/SkillsCircles";
+import Timeline from "@/components/portfolio/Timeline";
 
 type Tab = "graphic" | "frontend";
 
@@ -20,10 +22,13 @@ export default function AboutSkills() {
     
 
       <div className="mt-10">
-        <div className="mb-3 flex items-center justify-between">
+      
+
+         <div className=" p-5">
+          <SkillsCircles /> </div>
+           <div className="mb-3 flex items-center justify-between">
           <h3 className="text-xl text-neutral-800">My Work</h3>
         </div>
-
        
         <div className="mb-4 flex items-center gap-8 border-b border-neutral-200">
           {[
@@ -59,9 +64,7 @@ export default function AboutSkills() {
       </div>
       
       <div className="mt-8">
-        <div className=" p-5">
-          <SkillsGrid />
-        </div>
+       <Timeline />
       </div>
 
       

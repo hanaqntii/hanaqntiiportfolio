@@ -15,10 +15,10 @@ function LevelDots({ n }: { n: number }) {
 export default function SkillsCarousel() {
   return (
     <section className="w-full max-w-xl min-w-0"> {/* عرض صفحه ثابت */}
-      <div className="mb-3 flex items-center justify-between">
+      <div className="mb-3 flex items-center">
         <h3 className="font-semibold text-xl">
-          Skills <Icon name="more_vert" className="text-neutral-900" />
-        </h3>
+          Skills</h3> <Icon name="more_vert" className="text-neutral-900" />
+        
       </div>
 
       {/* ظرف جلوگیری از اورفلو سراسری */}

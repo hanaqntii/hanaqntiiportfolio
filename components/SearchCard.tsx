@@ -84,7 +84,7 @@ useEffect(() => {
         </div>
 
         <div className="pt-3 flex justify-center  gap-3 md:pb-6">
-          <a href="/Hana_Ghanati_Resume.pdf" className="rounded-md text-xs sm:text-base  border-neutral-50 bg-neutral-50 px-4 py-2  hover:shadow-md  border hover:border-neutral-200">
+          <a href="/resume.pdf" className="rounded-md text-xs sm:text-base  border-neutral-50 bg-neutral-50 px-4 py-2  hover:shadow-md  border hover:border-neutral-200">
             Hana’s resume
           </a>
           <Link href="/about?tab=portfolio" className="rounded-md border-neutral-50 text-xs sm:text-base  bg-neutral-50 px-4 py-2  hover:shadow-md border hover:border-neutral-200">

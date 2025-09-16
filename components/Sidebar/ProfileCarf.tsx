@@ -1,3 +1,4 @@
+import Image from "next/image";
 import MiniGallery from "./MiniGallery";
 
 export default function ProfileCarf(){
@@ -15,8 +16,7 @@ export default function ProfileCarf(){
             <hr className="my-4 text-neutral-200" />
 
             <p className="text-sm leading-6 border-neutral-800">
-              I started programming in 2014 with HTML/CSS and later JavaScript… (بیو
-              کوتاه).
+            Hana Ghanati is a front-end developer with a background in computer engineering, UI/UX design, and modern web technologies. With experience in both startups and freelance projects, she combines technical expertise with strong design skills, building user-centered digital products.
             </p>
 
             <hr className="my-4 text-neutral-200" />
@@ -28,34 +28,23 @@ export default function ProfileCarf(){
               </div>
               <div className="flex gap-2">
                 <dt className="w-28 text-neutral-500">Education</dt>
-                <dd>Azad University of Kashan (2010–2014)</dd>
+                <dd>Azad University of Kashan (2010–2015)</dd>
               </div>
               <div className="flex gap-2">
                 <dt className="w-28 text-neutral-500">Skills</dt>
                 <dd>React, Next.js, TypeScript, UI</dd>
               </div>
-              <div className="flex gap-2 border-t border-neutral-200 pt-3 ">
-                <dt className="w-28 text-neutral-500">Profiles</dt>
+              <div className="flex gap-2 border-t border-neutral-200 pt-1 ">
+                <dt className="w-28 text-neutral-500 pt-3">Profiles</dt>
                 <dd className="flex gap-2">
-                  <span className="h-6 w-6 rounded bg-neutral-200 inline-block" />
-                  <span className="h-6 w-6 rounded bg-neutral-200 inline-block" />
-                  <span className="h-6 w-6 rounded bg-neutral-200 inline-block" />
-                </dd>
-              </div>
-                 <div className="flex gap-2 border-t border-neutral-200 pt-3">
-                <dt className="w-28 text-neutral-500">Favourite book</dt>
-                <dd className="flex gap-2 ">
-                  <span className="h-6 w-6 rounded bg-neutral-200 inline-block" />
-                  <span className="h-6 w-6 rounded bg-neutral-200 inline-block" />
-                  <span className="h-6 w-6 rounded bg-neutral-200 inline-block" />
-                </dd>
-              </div>
-              <div className="flex gap-2 border-t border-neutral-200 pt-3">
-                <dt className="w-28 text-neutral-500">Favourite movies</dt>
-                <dd className="flex gap-2">
-                  <span className="h-6 w-6 rounded bg-neutral-200 inline-block" />
-                  <span className="h-6 w-6 rounded bg-neutral-200 inline-block" />
-                  <span className="h-6 w-6 rounded bg-neutral-200 inline-block" />
+                <div className="flex gap-3">
+                                      <div className="h-10 w-16 ">
+                                      <Image src="/socialicon/linkedin.svg" alt="LinkedIn" width={40} height={40} className="m-auto mt-2"/>
+                                         </div>
+                                      <div className="h-10 w-16 " >  <Image src="/socialicon/instagram_icon.svg" alt="LinkedIn" width={40} height={40} className="m-auto mt-2"/></div>
+                                      <div className="h-10 w-16 " > <Image src="/socialicon/github_icon.svg" alt="LinkedIn" width={40} height={40} className="m-auto mt-2"/> </div>
+                                      <div className="h-10 w-16 " > <Image src="/socialicon/gmail.svg" alt="LinkedIn" width={40} height={40} className="m-auto mt-2"/> </div>
+                                    </div>
                 </dd>
               </div>
             </dl>

@@ -11,7 +11,7 @@ type HeadProps = {
 export default function HeadComponent({search}:HeadProps) {
   return (
     <>
-    <header className="bg-white mb-10 h-10 ">
+    <header className="bg-white mb-10 md:mb-20 h-10 ">
       <div className="mx-auto  px-4 py-4 flex items-center justify-between ">
         <div className="flex items-center gap-4 w-3/4 ">
        <Link href="/" className="flex items-center gap-2">

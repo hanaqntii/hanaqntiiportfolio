@@ -16,7 +16,7 @@ export default function AboutDeatails() {
   return (
     
     <>
-    <main className=" max-w-7xl  mt-10 lg:px-8 pb-16">
+    <main className=" max-w-7xl  mt-5  lg:px-6 pb-16">
 
       <section className="grid gap-8 md:grid-cols-[1.6fr_1fr]">
 
@@ -33,26 +33,11 @@ export default function AboutDeatails() {
               Hana Ghanati
             </Link>
             <p className="text-sm text-neutral-700">
-              Front-end developer & UI/UX designer. Experienced with React, Next.js and
-              TypeScript…
+            Hana Ghanati is a front-end developer with a background in computer engineering, UI/UX design, and modern web technologies. With experience in both startups and freelance projects, she combines technical expertise with strong design skills, building user-centered digital products.
             </p>
           </article>
           <SkillSlider/>
           <PeopleAlsoAsk items={faqs} />
-        <article className="space-y-1 ml-6">
-            <p
-              className="text-sm text-neutral-700 underline"
-            >
-              https://en.wikipedia.org › wiki › Hana Ghanati
-            </p>
-            <Link href="/wiki/hana-ghanati" className="text-xl text-blue-700 hover:underline mt-4">
-              Hana Ghanati
-            </Link>
-            <p className="text-sm text-neutral-700">
-              Front-end developer & UI/UX designer. Experienced with React, Next.js and
-              TypeScript…
-            </p>
-          </article>
           <ProjectsGrid/>
             <SocialLink/>
         </section>
