@@ -7,7 +7,7 @@ import Icon from "./Icon"
  export default function SocialLink() {
     return (
         <>
-        <section className="space-y-2 ml-6">
+        <section className="space-y-2 ">
          <div className="flex ">
             <h3 className="font-semibold text-xl" >Social Media Link</h3>
             <Icon name="more_vert" className="text-neutral-900 pt-0.5"/>
