@@ -3,7 +3,6 @@
 import { useState, useMemo } from "react";
 import ProjectCard from "@/components/ProjectCard";
 import { graphicProjects, frontendProjects } from "@/app/data/projects"; 
-import SkillsGrid from "./SkillsGrid";
 import SkillsCircles from "@/components/portfolio/SkillsCircles";
 import Timeline from "@/components/portfolio/Timeline";
 
@@ -27,7 +26,7 @@ export default function AboutSkills() {
          <div className=" p-5">
           <SkillsCircles /> </div>
            <div className="mb-3 flex items-center justify-between">
-          <h3 className="text-xl text-neutral-800">My Work</h3>
+          <h3 className="text-xl text-neutral-800 font-semibold">My Work</h3>
         </div>
        
         <div className="mb-4 flex items-center gap-8 border-b border-neutral-200">
@@ -69,14 +68,17 @@ export default function AboutSkills() {
 
       
       <div className="mt-10">
-        <div className="mb-3 flex items-center gap-2 text-[13px] text-neutral-600">
-          <span>🗣️</span><span>Client reviews</span><span className="text-neutral-400">⋯</span>
+        <div className="mb-3 flex items-center gap-2 font-semibold text-2xl ">
+          <span>🗣️</span><span>Client reviews</span><span>⋯</span>
         </div>
 
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 mb-10">
           {[
             { id: "r1", name: "Sara H.", text: "On time delivery and pixel-perfect UI. Great communication.", role: "Product Manager" },
             { id: "r2", name: "Armin K.", text: "Clean code, fast iterations, and thoughtful UX decisions.", role: "Founder" },
+             { id: "r3", name: "Ramin B.", text: "Clean code, fast iterations, and thoughtful UX decisions.", role: "Founder" },
+              { id: "r4", name: "Alireza GH.", text: "Clean code, fast iterations, and thoughtful UX decisions.", role: "Founder" },
+               { id: "r5", name: "Pooneh F.", text: "Clean code, fast iterations, and thoughtful UX decisions.", role: "Founder" },
           ].map(r => (
             <figure key={r.id} className="rounded-xl border border-neutral-200 p-4">
               <figcaption className="mb-2 text-sm font-medium text-neutral-800">{r.name} · <span className="font-normal text-neutral-500">{r.role}</span></figcaption>
