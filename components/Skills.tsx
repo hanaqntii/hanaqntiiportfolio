@@ -3,7 +3,7 @@
 import { useState, useMemo } from "react";
 import ProjectCard from "@/components/ProjectCard";
 import { graphicProjects, frontendProjects } from "@/app/data/projects"; 
-import SkillsCircles from "@/components/portfolio/SkillsCircles";
+import SkillsSlider from "@/components/SkillsSlider";
 import Timeline from "@/components/portfolio/Timeline";
 
 type Tab = "graphic" | "frontend";
@@ -24,12 +24,8 @@ export default function AboutSkills() {
       
 
          <div className="  p-5">
-          <h2 className="text-2xl font-semibold mb-6">Skills</h2>
-          <SkillsCircles /> </div>
-        <h2 className="font-semibold text-2xl"> Education & Experience </h2>
-         <div className="mt-8 border-t-2 border-neutral-200">
-       <Timeline />
-      </div>
+          <SkillsSlider /> </div>
+       
        
           <h2 className="text-2xl font-semibold mb-12 border-b-2 border-neutral-300 py-4 ">My Work</h2>
       
@@ -68,7 +64,10 @@ export default function AboutSkills() {
       </div>
       
      
-
+ <h2 className="font-semibold text-2xl"> Education & Experience </h2>
+         <div className="mt-8 border-t-2 border-neutral-200">
+       <Timeline />
+      </div>
        <div className="mb-3 flex items-center gap-2 mt-10 font-semibold text-2xl ">
          <span>Client reviews</span>
         </div>
