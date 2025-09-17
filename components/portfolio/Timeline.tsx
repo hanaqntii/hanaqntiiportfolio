@@ -39,8 +39,8 @@ export default function Timeline() {
   }, []);
 
   return (
-    <section className="mx-auto max-w-6xl py-16">
-      <h2 className="text-2xl font-semibold mb-12 ">Education & Experience</h2>
+    <section className="mx-auto max-w-6xl py-16 mb-5">
+  
 
       <div ref={wrapRef} className="relative overflow-hidden">
         {/* ریل سراسری */}

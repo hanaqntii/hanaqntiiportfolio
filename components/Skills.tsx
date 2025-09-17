@@ -23,13 +23,18 @@ export default function AboutSkills() {
       <div className="mt-10">
       
 
-         <div className=" p-5">
+         <div className="  p-5">
+          <h2 className="text-2xl font-semibold mb-6">Skills</h2>
           <SkillsCircles /> </div>
-           <div className="mb-3 flex items-center justify-between">
-          <h3 className="text-xl text-neutral-800 font-semibold">My Work</h3>
-        </div>
+        <h2 className="font-semibold text-2xl"> Education & Experience </h2>
+         <div className="mt-8 border-t-2 border-neutral-200">
+       <Timeline />
+      </div>
        
+          <h2 className="text-2xl font-semibold mb-12 border-b-2 border-neutral-300 py-4 ">My Work</h2>
+      
         <div className="mb-4 flex items-center gap-8 border-b border-neutral-200">
+          
           {[
            
             { k: "frontend", label: "Front-End Development" },
@@ -56,29 +61,26 @@ export default function AboutSkills() {
             ))}
           </div>
         ) : (
-          <div className="rounded-lg border border-neutral-200 p-6 text-sm text-neutral-600">
+          <div className="rounded-lg border  border-neutral-200 p-6 text-sm text-neutral-600">
             Nothing here yet — coming soon.
           </div>
         )}
       </div>
       
-      <div className="mt-8">
-       <Timeline />
-      </div>
+     
 
-      
-      <div className="mt-10">
-        <div className="mb-3 flex items-center gap-2 font-semibold text-2xl ">
-          <span>🗣️</span><span>Client reviews</span><span>⋯</span>
+       <div className="mb-3 flex items-center gap-2 mt-10 font-semibold text-2xl ">
+         <span>Client reviews</span>
         </div>
 
+      <div className="mt-5 border-t-2 border-neutral-200 pt-5">
+       
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 mb-10">
           {[
             { id: "r1", name: "Sara H.", text: "On time delivery and pixel-perfect UI. Great communication.", role: "Product Manager" },
             { id: "r2", name: "Armin K.", text: "Clean code, fast iterations, and thoughtful UX decisions.", role: "Founder" },
              { id: "r3", name: "Ramin B.", text: "Clean code, fast iterations, and thoughtful UX decisions.", role: "Founder" },
               { id: "r4", name: "Alireza GH.", text: "Clean code, fast iterations, and thoughtful UX decisions.", role: "Founder" },
-               { id: "r5", name: "Pooneh F.", text: "Clean code, fast iterations, and thoughtful UX decisions.", role: "Founder" },
           ].map(r => (
             <figure key={r.id} className="rounded-xl border border-neutral-200 p-4">
               <figcaption className="mb-2 text-sm font-medium text-neutral-800">{r.name} · <span className="font-normal text-neutral-500">{r.role}</span></figcaption>

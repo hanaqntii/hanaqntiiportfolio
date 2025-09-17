@@ -5,22 +5,17 @@ import { skills } from "@/app/about/about.data";
 
 export default function SkillsCircles() {
   return (
-    <section className="mx-auto max-w-5xl py-10">
-      <h2 className="text-2xl font-semibold mb-6">Skills</h2>
-      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8">
+    <section className=" border-t-2 border-neutral-200  max-w-5xl  p-10">
+    
+      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5  gap-8">
         {skills.map((s) => (
-          <div key={s.name} className="relative flex flex-col items-center">
+          <div key={s.name} className="relative flex flex-col  shadow-sm rounded-3xl w-40 h-40 border-2 border-neutral-200 mb-5 items-center">
             
             {/* لوگوی بزرگ کم‌رنگ */}
-            <img
-              src={`/skillicon/${s.name}.svg`}
-              alt={`${s.name} logo`}
-              className="w-24 h-24 object-contain  "
-            />
-
+             <p className=" text-xl my-15 font-semibold text-neutral-700">{s.name.toUpperCase()}</p>
             {/* حلقه درصد روی گوشه پایین چپ */}
             <div
-              className="absolute -bottom-0.5 -left-1 size-16 rounded-full grid place-items-center"
+              className="absolute -bottom-8 size-16 rounded-full grid place-items-center"
               style={{
                 background: `conic-gradient(${s.color} ${s.value * 3.6}deg, transparent 0)`,
               }}
@@ -33,7 +28,7 @@ export default function SkillsCircles() {
             </div>
 
             {/* نام اسکیل */}
-            <p className="mt-3 text-sm text-neutral-300">{s.name.toUpperCase()}</p>
+         
           </div>
         ))}
       </div>
