@@ -4,11 +4,8 @@ import SignIn from './SIgnIn';
 import Link from 'next/link';
 
 
-type HeadProps = {
-  search?: string; 
-};
 
-export default function HeadComponent({search}:HeadProps) {
+export default function HeadComponent() {
   return (
     <>
     <header className="bg-white mb-10 md:mb-20 h-10 ">
@@ -29,7 +26,7 @@ export default function HeadComponent({search}:HeadProps) {
 >
   <input
     className="flex-1 bg-transparent outline-none text-sm ml-3"
-    defaultValue={search}
+    defaultValue="hana ghanati"
     aria-label="search"
   />
 
