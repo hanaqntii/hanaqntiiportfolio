@@ -7,10 +7,10 @@ import AboutTabs from "@/components/about/AboutTabs";
 export default function AboutPage() {
   return (
     <>
-      <HeadComponent search="hana portfolio" />
-      <main className="max-w-6xl px-4 py-8">
+     <main className="max-w-6xl px-4 py-8">
+      <HeadComponent />
         <Suspense fallback={<p className="text-neutral-500">Loading tabs…</p>}>
-          <AboutTabs />
+        <AboutTabs />
         </Suspense>
       </main>
     </>

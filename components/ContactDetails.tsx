@@ -26,7 +26,7 @@ export default function ContactDetails() {
     <section className="max-w-4xl  p-6">
       <div className="grid gap-10 md:grid-cols-2 items-start">
         <div className="relative w-full hidden md:block h-full aspect-[4/5] overflow-hidden rounded-2xl bg-neutral-100">
-          <Image src="/contactpic.jpeg" alt="Contact — say hi!" fill className="object-cover " sizes="(min-width:768px) 32rem, 100vw" />
+          <Image src="/hanas/p1.jpg" alt="Contact — say hi!" fill className="object-cover " sizes="(min-width:768px) 32rem, 100vw" />
         </div>
 
         <div className="flex flex-col gap-5">

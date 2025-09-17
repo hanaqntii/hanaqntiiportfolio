@@ -7,10 +7,10 @@ export default function AboutPage() {
   return (
     <main className=" px-4 py-8">
       <Suspense fallback={null}>
-        <HeadComponent search="hana portfolio" />
+      <HeadComponent/>
       </Suspense>
       <Suspense fallback={<p className="text-neutral-500">Loading tabs…</p>}>
-        <AboutTabs />
+      <AboutTabs />
       </Suspense>
     </main>
   );
