@@ -2,10 +2,10 @@ import type { ReactNode } from "react";
 export const faqs = [
   { q: "How can we contact with Hana?", a: "You can easily get in touch with Hana through the Contact page of this website or by sending an email to hanaghanati91@gmail.com.Her social media links are also listed on the Contact page. Additionally, she can be reached directly via phone at +98 905 279 0390"
  },
-  { q: "What are Hana’s top skills?", a: "React, Next.js,Javascript, TypeScript, UI design. " },
-  { q: "What is Hana’s plan for next 5 year?", a: "Hana’s goal is to become a senior front-end developer and designer at a leading tech company, contributing to innovative projects and growing her expertise in modern web technologies and UI/UX design" },
-   { q: "What are Hana’s top skills?", a: "React, Next.js,Javascript, TypeScript, UI design. " },
-    { q: "What are Hana’s top skills?", a: "React, Next.js,Javascript, TypeScript, UI design. " },
+  { q: " Which technologies does Hana use most?", a: "React, Next.js, TypeScript, Tailwind CSS, and modern tools like Git and API integrations. " },
+  { q: "What is Hana looking for now?", a: "A role where she can grow as a mid-level React/Next.js developer, contribute to meaningful projects, and collaborate in creative teams." },
+   { q: "What makes Hana different from other developers?", a: "She combines technical skills with design thinking — delivering clean code and user-friendly interfaces that feel intuitive and professional. " },
+    { q: "Why should we hire Hana? ?", a: "You should hire Hana because she combines strong technical expertise in React, Next.js, and modern front-end development with a keen eye for UI/UX design. She writes clean, maintainable code, adapts quickly to new challenges, and collaborates effectively in teams. With both design sensitivity and engineering skills, she builds user-friendly, scalable products that deliver real value. " },
 ];
 
 
