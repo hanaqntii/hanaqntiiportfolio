@@ -63,7 +63,7 @@ export default async function Page({
         </ul>
       ) : null}
 
-      <div className="mt-6 flex gap-3">
+   {/*   <div className="mt-6 flex gap-3">
         {p.demo && (
           <a
             href={p.demo}
@@ -82,7 +82,7 @@ export default async function Page({
             GitHub
           </a>
         )}
-      </div>
+      </div>*/ }
 
       <section className="prose prose-neutral mt-10">
         <h2>Goals</h2>

@@ -64,10 +64,7 @@ export default function AboutSkills() {
       </div>
       
      
- <h2 className="font-semibold text-2xl"> Education & Experience </h2>
-         <div className="mt-8 border-t-2 border-neutral-200">
-       <Timeline />
-      </div>
+ 
        <div className="mb-3 flex items-center gap-2 mt-10 font-semibold text-2xl ">
          <span>Client reviews</span>
         </div>

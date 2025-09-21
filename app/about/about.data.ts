@@ -4,6 +4,8 @@ export const faqs = [
  },
   { q: "What are Hana’s top skills?", a: "React, Next.js,Javascript, TypeScript, UI design. " },
   { q: "What is Hana’s plan for next 5 year?", a: "Hana’s goal is to become a senior front-end developer and designer at a leading tech company, contributing to innovative projects and growing her expertise in modern web technologies and UI/UX design" },
+   { q: "What are Hana’s top skills?", a: "React, Next.js,Javascript, TypeScript, UI design. " },
+    { q: "What are Hana’s top skills?", a: "React, Next.js,Javascript, TypeScript, UI design. " },
 ];
 
 

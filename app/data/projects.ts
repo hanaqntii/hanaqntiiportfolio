@@ -2,11 +2,12 @@ export type Project = {
   slug: string;
   title: string;
   desc: string;
-  image?: string;
-  tags?: string[];
-  demo?: string;
-  github?: string;
-  href?: string;
+  tags: string[];
+  image: string;
+  href?: string;    // اختیاری
+  date?: string;    // اختیاری
+  client?: string;  // اختیاری
+  repo?: string;    // اختیاری
 };
 
 export const graphicProjects: Project[] = [

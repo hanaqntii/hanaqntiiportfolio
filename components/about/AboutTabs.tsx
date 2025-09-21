@@ -37,7 +37,7 @@ export default function AboutTabs() {
   const setTab = (t: Tab) => router.replace(`/about?tab=${t}`, { scroll: false });
 
   return (
-    <div className="mt-3 sm:mx-16 mx-1 md:px-12">
+    <div className="mt-3 sm:mx-16 mx-1">
       <nav role="tablist" aria-label="About sections" className="flex gap-6 border-b border-neutral-200 text-sm mx-0 min-w-full sm:mx-6">
         {TABS.map((t) => {
           const selected = active === t;
