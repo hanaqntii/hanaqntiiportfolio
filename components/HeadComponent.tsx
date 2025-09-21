@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Icon from "@/components/Icon";
-import Signin from "./Singin";
+import Signin from "./SignIn";
 import Link from "next/link";
 
 export default function HeadComponent() {
