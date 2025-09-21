@@ -1,5 +1,5 @@
 
-import SignIn from "./SIgnIn"
+import SignIn from "./Singin"
 
 export default function Navbar(){
   return (

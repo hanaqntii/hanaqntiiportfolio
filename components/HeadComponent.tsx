@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Icon from "@/components/Icon";
-import SignIn from "./SIgnIn";
+import Signin from "./Singin";
 import Link from "next/link";
 
 export default function HeadComponent() {
@@ -51,7 +51,7 @@ export default function HeadComponent() {
 
           {/* دکمه/باکس ورود؛ موبایل زیر، دسکتاپ راست */}
           <div className="self-stretch md:self-auto hidden md:block">
-            <SignIn />
+            <Signin />
           </div>
         </div>
       </div>
